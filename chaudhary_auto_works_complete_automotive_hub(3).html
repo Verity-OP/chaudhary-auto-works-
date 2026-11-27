@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaudhary Auto Works | Pi Cutter & Vinyl Stickers, Number Plates, Car Perfumes, Phone Holders & Bike Repairs</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Teko', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              red: '#FF2A38',
+              orange: '#FF6B00',
+              amber: '#FF9E00',
+              yellow: '#FFC800',
+              dark: '#080C14',
+              surface: '#0F1622',
+              card: '#151E2E',
+              border: '#233044',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .carbon-mesh {
+      background-color: #080C14;
+      background-image: radial-gradient(rgba(255, 107, 0, 0.08) 1.2px, transparent 1.2px);
+      background-size: 20px 20px;
+    }
+    .neon-glow-orange {
+      box-shadow: 0 0 25px -4px rgba(255, 107, 0, 0.45);
+    }
+    .neon-border-orange {
+      border: 1px solid rgba(255, 107, 0, 0.35);
+    }
+    /* Smooth custom scrollbars */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080C14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #233044;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF6B00;
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-brand-orange selection:text-white">
+
+  <!-- TOP EMERGENCY & HIGHLIGHT BAR -->
+  <div class="bg-gradient-to-r from-brand-red via-brand-orange to-brand-amber text-black font-extrabold text-xs sm:text-sm py-2 px-4 shadow-lg flex items-center justify-between overflow-x-auto">
+    <div class="max-w-7xl mx-auto w-full flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2 whitespace-nowrap">
+        <span class="bg-black text-brand-amber px-2 py-0.5 rounded text-[10px] tracking-wider uppercase font-black">Official</span>
+        <span>Pi-Cutter Radium • Vinyl Wraps • Number Plates • Name & Office Plates • Car Perfumes • Bike Servicing</span>
+      </div>
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="tel:9919974371" class="hidden sm:inline-flex items-center gap-1.5 font-bold hover:text-white transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 fill-black"></i>
+          <span>9919974371</span>
+        </a>
+        <a href="https://wa.me/919919974371?text=Hello%20Chaudhary%20Auto%20Works,%20I%20want%20to%20order/inquire" target="_blank" rel="noopener noreferrer" class="bg-black text-white hover:bg-slate-900 px-2.5 py-0.5 rounded text-xs font-bold transition flex items-center gap-1">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-50 bg-brand-surface/95 backdrop-blur-md border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-brand-red to-brand-orange flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+          <i data-lucide="wrench" class="w-6 h-6 text-white stroke-[2.5]"></i>
+        </div>
+        <div>
+          <div class="font-display text-3xl sm:text-4xl tracking-wider uppercase text-white font-bold leading-none">
+            Chaudhary <span class="text-brand-orange">Auto Works</span>
+          </div>
+          <p class="text-[10px] tracking-widest text-slate-400 font-semibold uppercase">Custom Radium • Plates • Tuning & Care</p>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold tracking-wide">
+        <a href="#services" class="text-slate-300 hover:text-brand-orange transition-colors">All Services</a>
+        <a href="#stickers-section" class="text-slate-300 hover:text-brand-orange transition-colors">Pi & Vinyl Stickers</a>
+        <a href="#plates-perfumes" class="text-slate-300 hover:text-brand-orange transition-colors">Vehicle Plates & Perfumes</a>
+        <a href="#signage-section" class="text-slate-300 hover:text-brand-orange transition-colors">Name & Office Plates</a>
+        <a href="#repair-section" class="text-slate-300 hover:text-brand-orange transition-colors">Bike & Scooter Repair</a>
+        <a href="#calculator" class="text-brand-amber hover:text-brand-orange transition-colors flex items-center gap-1">
+          <i data-lucide="calculator" class="w-4 h-4"></i>
+          <span>Instant Quote</span>
+        </a>
+        <a href="#contact" class="text-slate-300 hover:text-brand-orange transition-colors">Contact</a>
+      </nav>
+
+      <!-- Header CTAs -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:9919974371" class="flex items-center gap-2 px-4 py-2.5 rounded-xl border border-brand-orange/40 bg-brand-orange/10 hover:bg-brand-orange/20 text-brand-orange text-sm font-bold transition">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          <span>9919974371</span>
+        </a>
+        <button onclick="openBookingModal('General Estimate')" class="bg-gradient-to-r from-brand-orange to-brand-red text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow-lg hover:brightness-110 active:scale-95 transition-all">
+          Book Service
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-xl bg-brand-card border border-brand-border text-slate-200">
+        <i data-lucide="menu" id="menuIcon" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-brand-card border-b border-brand-border px-6 py-6 space-y-4">
+      <a href="#services" onclick="toggleMenu()" class="block text-slate-300 hover:text-brand-orange font-medium">All Services & Products</a>
+      <a href="#stickers-section" onclick="toggleMenu()" class="block text-slate-300 hover:text-brand-orange font-medium">Pi Cutter & Vinyl Stickers</a>
+      <a href="#plates-perfumes" onclick="toggleMenu()" class="block text-slate-300 hover:text-brand-orange font-medium">Plates, Perfumes & Keychains</a>
+      <a href="#signage-section" onclick="toggleMenu()" class="block text-slate-300 hover:text-brand-orange font-medium">Name & Office Plates</a>
+      <a href="#repair-section" onclick="toggleMenu()" class="block text-slate-300 hover:text-brand-orange font-medium">Bike & Scooter Servicing</a>
+      <a href="#calculator" onclick="toggleMenu()" class="block text-brand-amber font-semibold">Instant Cost Calculator</a>
+      <a href="#contact" onclick="toggleMenu()" class="block text-slate-300 hover:text-brand-orange font-medium">Location & Contact</a>
+      <div class="pt-4 border-t border-brand-border flex flex-col gap-2">
+        <a href="tel:9919974371" class="w-full py-3 bg-brand-border text-brand-orange rounded-xl font-bold flex items-center justify-center gap-2">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          Call 9919974371
+        </a>
+        <button onclick="toggleMenu(); openBookingModal('Mobile Menu')" class="w-full py-3 bg-gradient-to-r from-brand-orange to-brand-red text-white font-bold rounded-xl shadow-md">
+          Request Instant Quote
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative carbon-mesh pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden border-b border-brand-border">
+    <div class="absolute -top-10 right-10 w-80 h-80 bg-brand-orange/15 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-0 left-10 w-96 h-96 bg-brand-red/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-surface border border-brand-orange/40 text-brand-orange text-xs sm:text-sm font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+            Pi-Cutter Radium • Vinyl Wraps • Number Plates • Name & Office Plates • Auto Care
+          </div>
+          
+          <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-none text-white">
+            CUSTOMIZE & TUNE YOUR RIDE AT <br>
+            <span class="font-display tracking-wider uppercase text-transparent bg-clip-text bg-gradient-to-r from-brand-orange via-brand-amber to-brand-red">
+              CHAUDHARY AUTO WORKS
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+            From precision <strong>Pi Cutter Radium & Premium Vinyl Stickers</strong> to embossed <strong>Number Plates</strong>, custom <strong>Name Plates & Corporate Office Plates</strong>, luxury <strong>Car Perfumes</strong>, <strong>Key Chains</strong>, vibration-proof <strong>Phone Mounts</strong>, and full <strong>Bike & Scooter Servicing</strong> — your complete craft studio.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="tel:9919974371" class="flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-red text-white font-bold text-base shadow-xl shadow-brand-orange/20 hover:scale-105 active:scale-95 transition-all">
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+              <span>Call 9919974371</span>
+            </a>
+
+            <a href="https://wa.me/919919974371?text=Hello%20Chaudhary%20Auto%20Works!%20I%20am%20interested%20in%20stickers,%20number%20plates%20and%20servicing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-bold text-base shadow-lg hover:scale-105 active:scale-95 transition-all">
+              <i data-lucide="message-circle" class="w-5 h-5 text-slate-950"></i>
+              <span>WhatsApp Us</span>
+            </a>
+
+            <a href="#calculator" class="px-6 py-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange text-slate-200 font-semibold text-base transition">
+              Calculate Estimate
+            </a>
+          </div>
+
+          <!-- Quick trust numbers -->
+          <div class="pt-6 border-t border-brand-border/70 grid grid-cols-3 gap-4 text-center sm:text-left">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white font-display tracking-wider">100%</div>
+              <p class="text-xs text-slate-400">High-Precision Plotter Cut</p>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-orange font-display tracking-wider">ALL BRANDS</div>
+              <p class="text-xs text-slate-400">Bikes, Scooters & Cars</p>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-yellow font-display tracking-wider">EXPRESS</div>
+              <p class="text-xs text-slate-400">Same-Day Pick & Fitting</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick Feature Card Collage -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-gradient-to-b from-brand-card to-brand-surface p-6 sm:p-8 rounded-3xl border border-brand-border shadow-2xl">
+            <div class="absolute -top-3 -right-3 bg-brand-red text-white text-xs font-black uppercase px-3.5 py-1 rounded-full shadow-lg">
+              Top Rated Works
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-center justify-between border-b border-brand-border pb-3">
+                <div>
+                  <h3 class="text-lg font-bold text-white">Popular Store Specialities</h3>
+                  <p class="text-xs text-slate-400">Instant pick-up & on-the-spot fitting</p>
+                </div>
+                <div class="p-2.5 rounded-xl bg-brand-orange/15 text-brand-orange">
+                  <i data-lucide="sparkles" class="w-6 h-6"></i>
+                </div>
+              </div>
+
+              <!-- Mini cards list -->
+              <div class="space-y-3">
+                <!-- 1: Pi Cutter & Vinyl -->
+                <div class="flex items-center gap-3 p-3 rounded-2xl bg-brand-dark/80 border border-brand-border hover:border-brand-orange/50 transition">
+                  <div class="w-11 h-11 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="scissors" class="w-5 h-5"></i>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h4 class="text-sm font-bold text-white truncate">Pi-Cutter & Vinyl Stickers</h4>
+                    <p class="text-xs text-slate-400 truncate">Radium graphics, matte/gloss wraps, racing stripes</p>
+                  </div>
+                  <span class="text-xs font-bold text-brand-orange">Precision</span>
+                </div>
+
+                <!-- NEW: Name & Office Plates -->
+                <div class="flex items-center gap-3 p-3 rounded-2xl bg-brand-dark/80 border border-brand-border hover:border-teal-500/50 transition">
+                  <div class="w-11 h-11 rounded-xl bg-teal-500/20 text-teal-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="briefcase" class="w-5 h-5"></i>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h4 class="text-sm font-bold text-white truncate">Name & Office Signage Plates</h4>
+                    <p class="text-xs text-slate-400 truncate">Home acrylic names, brass plaques & office cabin doors</p>
+                  </div>
+                  <span class="text-xs font-bold text-teal-400">Custom</span>
+                </div>
+
+                <!-- 2: Plates & Keychains -->
+                <div class="flex items-center gap-3 p-3 rounded-2xl bg-brand-dark/80 border border-brand-border hover:border-brand-amber/50 transition">
+                  <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="hash" class="w-5 h-5"></i>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h4 class="text-sm font-bold text-white truncate">Number Plates & Key Chains</h4>
+                    <p class="text-xs text-slate-400 truncate">Embossed 3D plates & custom metal keyrings</p>
+                  </div>
+                  <span class="text-xs font-bold text-brand-amber">Crafted</span>
+                </div>
+
+                <!-- 3: Perfumes & Holders -->
+                <div class="flex items-center gap-3 p-3 rounded-2xl bg-brand-dark/80 border border-brand-border hover:border-blue-500/50 transition">
+                  <div class="w-11 h-11 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="wind" class="w-5 h-5"></i>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h4 class="text-sm font-bold text-white truncate">Car Perfumes & Phone Mounts</h4>
+                    <p class="text-xs text-slate-400 truncate">Vent organic scents & metal anti-shake chargers</p>
+                  </div>
+                  <span class="text-xs font-bold text-blue-400">Must Have</span>
+                </div>
+
+                <!-- 4: Bike Repair -->
+                <div class="flex items-center gap-3 p-3 rounded-2xl bg-brand-dark/80 border border-brand-border hover:border-brand-red/50 transition">
+                  <div class="w-11 h-11 rounded-xl bg-red-500/20 text-red-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="wrench" class="w-5 h-5"></i>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h4 class="text-sm font-bold text-white truncate">Bike & Scooter Repair Clinic</h4>
+                    <p class="text-xs text-slate-400 truncate">Engine tuning, Mobil/Castrol oil, brakes, wiring</p>
+                  </div>
+                  <span class="text-xs font-bold text-brand-red">Pro Care</span>
+                </div>
+              </div>
+
+              <!-- Quick call box -->
+              <div class="pt-2">
+                <a href="tel:9919974371" class="w-full flex items-center justify-center gap-2 p-3 rounded-xl bg-brand-border hover:bg-brand-orange/20 text-white font-bold text-sm transition">
+                  <i data-lucide="phone" class="w-4 h-4 text-brand-orange"></i>
+                  Call Master Craftsman: 9919974371
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL SERVICES & PRODUCTS SECTION WITH TABS -->
+  <section id="services" class="py-20 bg-brand-surface border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <span class="text-brand-orange font-bold text-sm tracking-widest uppercase">Chaudhary Auto Works Complete Offerings</span>
+        <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white">
+          Our Specialities & Products
+        </h2>
+        <p class="text-slate-400 text-base">
+          From computerized precision artwork to mechanical excellence. Filter through our catalogue below or contact us directly at <a href="tel:9919974371" class="text-brand-orange font-bold underline">9919974371</a>.
+        </p>
+
+        <!-- Category Tab Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-4">
+          <button onclick="filterCatalog('all')" class="tab-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-orange text-white transition" data-category="all">All Items</button>
+          <button onclick="filterCatalog('stickers')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-card hover:bg-brand-border text-slate-300 transition" data-category="stickers">Stickers & Vinyls</button>
+          <button onclick="filterCatalog('plates-perfumes')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-card hover:bg-brand-border text-slate-300 transition" data-category="plates-perfumes">Plates, Perfumes & Keychains</button>
+          <button onclick="filterCatalog('signage')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-card hover:bg-brand-border text-slate-300 transition" data-category="signage">Name & Office Plates</button>
+          <button onclick="filterCatalog('holders-mechanics')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-card hover:bg-brand-border text-slate-300 transition" data-category="holders-mechanics">Phone Holders & Bike Servicing</button>
+        </div>
+      </div>
+
+      <!-- Grid of offerings -->
+      <div id="catalogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- ITEM 1: Pi Cutter Radium Stickers -->
+        <div class="catalog-card stickers bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-orange-500/10 border border-orange-500/30 flex items-center justify-center text-orange-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="scissors" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-brand-orange uppercase tracking-wider mb-1">Precision Radium</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Pi Cutter Radium Stickers</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Micro-precision computerized plotter cutting for fuel tanks, visor accents, neon radium safety stripes, name lettering, and high-visibility night reflective stickers.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-orange"></i> High-luminescence night reflection radium</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-orange"></i> Custom fonts, clan emblems & custom branding</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-orange"></i> Machine pre-cut for 100% zero bubble fitting</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Pi Cutter Radium Stickers')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-brand-orange hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Order Pi-Cutter Sticker</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- ITEM 2: Premium Vinyl Stickers & Decals -->
+        <div id="stickers-section" class="catalog-card stickers bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-purple-500/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="layers" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-purple-400 uppercase tracking-wider mb-1">Vehicle Styling</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Premium Vinyl Stickers & Wraps</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              UV-resistant, waterproof vinyl decals in matte, gloss, carbon-fiber textured, and chrome finishes. Perfect for racing stripes, headlight tinting, and tank wrap protection.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Waterproof, sun-proof, scratch-resistant film</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Full tank stripes, mudguard & side-panel decals</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Leaves zero glue residue upon future removal</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Premium Vinyl Stickers')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-purple-600 hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Inquire Vinyl Decals</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- ITEM 3: Car & Vehicle Perfumes -->
+        <div id="plates-perfumes" class="catalog-card plates-perfumes bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-pink-500/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-pink-500/10 border border-pink-500/30 flex items-center justify-center text-pink-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="wind" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-pink-400 uppercase tracking-wider mb-1">Aroma & Freshness</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Luxury Car & Vehicle Perfumes</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Long-lasting premium automotive fragrances: AC vent diffusers, organic hanging wooden bottle scents, luxury dashboard gel blocks, and solar rotating air fresheners.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Up to 60+ days of long-lasting rich fragrance</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Popular scents: Black Ice, Wild Musk, Vanilla, Citrus, Royal Oud</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Spill-proof design suitable for car cabins & interiors</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Car & Vehicle Perfumes')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-pink-600 hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Pick Your Fragrance</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- ITEM 4: Number Plates -->
+        <div class="catalog-card plates-perfumes bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-brand-amber/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="hash" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-brand-amber uppercase tracking-wider mb-1">Identification</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Stylish Number Plates</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Custom number plates for all motorbikes, scooters, and cars. We offer embossed plates, 3D/4D acrylic gel plates, IND frames, and rattle-proof backings.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-amber"></i> High-definition 3D & 4D acrylic gel fonts</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-amber"></i> Weatherproof metal body with anti-rust coating</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-amber"></i> Front and rear custom sizes for every bike & car</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Custom Number Plates')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-brand-amber hover:text-black border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Design Your Plate</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- ITEM 5: Custom Keychains -->
+        <div class="catalog-card plates-perfumes bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-emerald-500/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="key" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-emerald-400 uppercase tracking-wider mb-1">Accessories</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Custom Keychains</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Heavy-duty metallic, braided leather, and precision acrylic keychains. Personalize with your vehicle registration number, name, or vehicle brand logo.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Royal Enfield, Pulsar, KTM, Activa official emblems</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Anti-scratch silicone smart key covers</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Stainless steel heavy-gauge ring that never bends</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Personalized Keychains')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-emerald-600 hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Order Keychain</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- NEW ITEM: Custom Name Plates (Home, Door & Desk) -->
+        <div id="signage-section" class="catalog-card signage bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-teal-500/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-teal-500/10 border border-teal-500/30 flex items-center justify-center text-teal-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="badge-check" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-teal-400 uppercase tracking-wider mb-1">Personalized Signage</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Custom Name Plates</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Artistic name plates for homes, flats, bungalows, villa gates, and personal study desks. Crafted with premium acrylic 3D letters, golden mirror finishes, waterproof wood composite, and LED backlighting.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-teal-400"></i> 3D embossed acrylic fonts & golden mirror vinyl</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-teal-400"></i> Weather-resistant & waterproof outdoor durability</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-teal-400"></i> Personalized family names, house numbers & icons</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Custom Home Name Plate')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-teal-600 hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Design Name Plate</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- NEW ITEM: Office Plates & Corporate Signage -->
+        <div class="catalog-card signage bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-cyan-500/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="building-2" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-cyan-400 uppercase tracking-wider mb-1">Corporate & Commercial</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Office Plates & Signboards</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Professional office door plates, executive cabin desk plaques, doctor/advocate name boards, departmental signages, directional indicators, and frosted reception logo boards.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Brass, brushed aluminum & cast acrylic plaques</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Executive desk wedges, cabin signs & meeting room tags</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Corporate company logo UV printing and chemical etching</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Corporate Office Plate')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-cyan-600 hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Order Office Plate</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- ITEM 6: Phone Holders for Bike & Car -->
+        <div class="catalog-card holders-mechanics bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-blue-500/60 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="smartphone" class="w-7 h-7"></i>
+            </div>
+            <div class="text-xs font-bold text-blue-400 uppercase tracking-wider mb-1">Rider Tech</div>
+            <h3 class="text-2xl font-bold text-white mb-2">Bike & Car Phone Holders</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+              Heavy-duty metal claw mounts with silicone dampeners to prevent camera vibration damage. Models include built-in waterproof USB fast charging ports and 360° ball rotation.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 font-medium mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-400"></i> Solid aluminum handlebar claw for zero slippage</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-400"></i> Quick USB QC 3.0 charger built-in for bike touring</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-400"></i> Magnetic & vent lock holders for car dashboards</li>
+            </ul>
+          </div>
+          <button onclick="openBookingModal('Phone Holders for Bike & Car')" class="w-full py-3 rounded-xl bg-brand-dark hover:bg-blue-600 hover:text-white border border-brand-border text-slate-200 text-sm font-bold transition flex items-center justify-center gap-2">
+            <span>Get Phone Mount</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- ITEM 7: Bike & Scooter Repairs -->
+        <div id="repair-section" class="catalog-card holders-mechanics bg-brand-card rounded-2xl p-7 border border-brand-border hover:border-brand-red/60 transition-all duration-300 flex flex-col justify-between group md:col-span-2 lg:col-span-3">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <div class="w-14 h-14 rounded-2xl bg-red-500/10 border border-red-500/30 flex items-center justify-center text-red-400 mb-6">
+                <i data-lucide="wrench" class="w-7 h-7"></i>
+              </div>
+              <div class="text-xs font-bold text-brand-red uppercase tracking-wider mb-1">Full Mechanical Care</div>
+              <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2">Bike & Scooter Repair, Tuning & Servicing</h3>
+              <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                Keep your motorcycle or scooter riding smooth, fuel efficient, and completely safe. Handled by experienced mechanics specializing in Splendor, HF Deluxe, Pulsar, Apache, Activa, Jupiter, Bullet & all gear/gearless two-wheelers.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-300 font-medium">
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> 100% Genuine Engine Oil (Castrol / Motul)</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> Brake shoe tuning & disc brake bleeding</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> Carburetor / Throttle Body ultrasonic cleaning</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> Complete wiring diagnosis, horns & LED lights</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> Chain slack adjustment & dry lubing</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> Quick tyre puncture repair & battery testing</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-brand-surface p-6 rounded-2xl border border-brand-border text-center space-y-4">
+              <div class="text-xs uppercase tracking-widest text-brand-orange font-bold">Emergency Breakdown Assistance</div>
+              <p class="text-white font-black text-xl">Bike Won't Start or Has Engine Issues?</p>
+              <p class="text-xs text-slate-400">Call Chaudhary Auto Works workshop immediately for fast troubleshooting advice.</p>
+              <a href="tel:9919974371" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-red text-white font-bold text-base flex items-center justify-center gap-2 shadow-lg">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                <span>Direct Hotline: 9919974371</span>
+              </a>
+              <button onclick="openBookingModal('Bike Servicing & Repair')" class="w-full py-2.5 rounded-xl bg-brand-dark border border-brand-border hover:border-slate-500 text-xs font-bold text-slate-300">
+                Book Workshop Inspection Slot
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE INSTANT QUOTE CALCULATOR -->
+  <section id="calculator" class="py-20 carbon-mesh border-b border-brand-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-brand-card p-6 sm:p-10 rounded-3xl border border-brand-orange/40 shadow-2xl relative">
+        
+        <div class="text-center space-y-2 mb-8">
+          <span class="text-xs font-bold text-brand-orange uppercase tracking-widest">Interactive Estimate</span>
+          <h2 class="text-3xl font-extrabold text-white">Chaudhary Auto Works Cost Estimator</h2>
+          <p class="text-slate-400 text-xs sm:text-sm">Select what you need below to calculate an approximate price range and send your order directly to our mechanic via WhatsApp.</p>
+        </div>
+
+        <!-- Calculator Items -->
+        <div class="space-y-4 mb-8">
+          
+          <!-- Item 1 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcSticker" value="180" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Pi Cutter Radium / Custom Sticker</p>
+                <p class="text-xs text-slate-400">Laser plotter cut visor/tank sticker in glowing radium</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹150 - ₹250</span>
+          </label>
+
+          <!-- Item 2 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcVinyl" value="350" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Premium Vinyl Decal / Racing Stripes</p>
+                <p class="text-xs text-slate-400">Matte / gloss wrap stripes & multi-color body accents</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹300 - ₹450</span>
+          </label>
+
+          <!-- Item 3 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcPlates" value="450" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Custom 3D / Embossed Vehicle Number Plate Pair</p>
+                <p class="text-xs text-slate-400">Front & rear plate with durable frame & clear fonts</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹400 - ₹550</span>
+          </label>
+
+          <!-- NEW Item 3B: Custom Name Plates -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-teal-500/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcNamePlate" value="500" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Custom Home / Door / Villa Name Plate</p>
+                <p class="text-xs text-slate-400">Acrylic 3D raised letters, waterproof base & modern fonts</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-teal-400">₹400 - ₹800</span>
+          </label>
+
+          <!-- NEW Item 3C: Office Signage Plate -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-cyan-500/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcOfficePlate" value="650" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Corporate Office Cabin / Desk / Door Plate</p>
+                <p class="text-xs text-slate-400">Executive metallic brass finish, brushed steel or frosted glass acrylic</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-cyan-400">₹500 - ₹1,200</span>
+          </label>
+
+          <!-- Item 4 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcPerfume" value="250" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Car AC Vent / Organic Wood Perfume</p>
+                <p class="text-xs text-slate-400">High aromatic concentration lasting 60+ days</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹200 - ₹350</span>
+          </label>
+
+          <!-- Item 5 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcHolder" value="550" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Heavy-Duty Bike/Car Phone Mount</p>
+                <p class="text-xs text-slate-400">Vibration dampener & rapid USB charging ready</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹450 - ₹700</span>
+          </label>
+
+          <!-- Item 6 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcKeychain" value="120" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Personalized Engraved Keychain</p>
+                <p class="text-xs text-slate-400">Heavy metal or leather finish with vehicle number tag</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹100 - ₹180</span>
+          </label>
+
+          <!-- Item 7 -->
+          <label class="flex items-center justify-between p-4 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-orange/50 cursor-pointer transition">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="calcRepair" value="400" class="calc-checkbox w-5 h-5 accent-brand-orange rounded" onchange="updateTotalEstimate()">
+              <div>
+                <p class="text-sm font-bold text-white">Complete Two-Wheeler Periodic Tuning & Inspection</p>
+                <p class="text-xs text-slate-400">Brake check, throttle wash, chain service & electrical test</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold text-brand-orange">₹350 - ₹500</span>
+          </label>
+        </div>
+
+        <!-- Calculated Summary Box -->
+        <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Estimated Package Total</p>
+            <div class="text-3xl sm:text-4xl font-extrabold text-white flex items-baseline gap-2">
+              <span id="estimatedTotal" class="text-brand-orange font-display text-4xl sm:text-5xl">₹0</span>
+              <span class="text-xs text-slate-400 font-normal">(Indicative cost based on selections)</span>
+            </div>
+          </div>
+          
+          <button onclick="sendCalculatedQuote()" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-red text-white font-bold text-sm uppercase tracking-wider shadow-lg hover:brightness-110 active:scale-95 transition flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Send Estimate on WhatsApp</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS & ADVANTAGES -->
+  <section class="py-20 bg-brand-surface border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
+        <span class="text-xs font-bold text-brand-orange uppercase tracking-widest">Rider Feedback</span>
+        <h2 class="text-3xl sm:text-4xl font-black uppercase text-white">Trusted by Hundreds of Riders</h2>
+        <p class="text-slate-400 text-sm">Real reviews from local motorcyclists and car owners visiting Chaudhary Auto Works.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Customer Review 1 -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-brand-border space-y-4">
+          <div class="flex items-center gap-1 text-brand-amber">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed italic">
+            "Got custom Pi-Cutter radium stickers made for my Pulsar 220 tank and visor. The glow at night is mind blowing. Extremely clean finish with zero bubbles!"
+          </p>
+          <div class="pt-2 border-t border-brand-border flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-white">Amit Verma</p>
+              <p class="text-[11px] text-slate-400">Pulsar Rider</p>
+            </div>
+            <span class="text-[10px] text-brand-orange bg-brand-surface px-2 py-1 rounded">Stickers & Plates</span>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-brand-border space-y-4">
+          <div class="flex items-center gap-1 text-brand-amber">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed italic">
+            "Their mechanics properly tuned my Activa scooter's carburetor and changed the engine oil. Mileage increased right away. Also bought an organic wooden car perfume that smells heavenly."
+          </p>
+          <div class="pt-2 border-t border-brand-border flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-white">Sandeep Chaudhary</p>
+              <p class="text-[11px] text-slate-400">Activa & Swift Owner</p>
+            </div>
+            <span class="text-[10px] text-brand-orange bg-brand-surface px-2 py-1 rounded">Service & Perfume</span>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-brand-border space-y-4">
+          <div class="flex items-center gap-1 text-brand-amber">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed italic">
+            "Bought the metal phone claw mount with USB charger before my highway tour. Even on heavy potholes, my phone didn't shake one bit. Honest pricing and polite service."
+          </p>
+          <div class="pt-2 border-t border-brand-border flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-white">Rohit Tiwari</p>
+              <p class="text-[11px] text-slate-400">Royal Enfield Classic</p>
+            </div>
+            <span class="text-[10px] text-brand-orange bg-brand-surface px-2 py-1 rounded">Phone Holder</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WORKSHOP CONTACT & VISIT DETAILS -->
+  <section id="contact" class="py-20 carbon-mesh">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-brand-card rounded-3xl border border-brand-border p-8 sm:p-12 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-block px-3 py-1 bg-brand-orange/20 text-brand-orange text-xs font-bold rounded-lg uppercase">
+              Visit Our Workshop & Store
+            </div>
+            <h2 class="text-3xl sm:text-5xl font-black text-white uppercase tracking-tight">
+              Get In Touch With Chaudhary Auto Works
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Drop by for immediate custom sticker cutting, stylish number plates, car perfumes, phone mounts, and bike repairs. Or give us a direct call at <a href="tel:9919974371" class="text-brand-orange font-bold underline">9919974371</a>.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+              <!-- Call -->
+              <div class="flex items-start gap-3">
+                <div class="p-3 rounded-xl bg-brand-orange/15 text-brand-orange shrink-0">
+                  <i data-lucide="phone-call" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Direct Phone Call</h4>
+                  <a href="tel:9919974371" class="text-2xl font-black text-white hover:text-brand-orange transition font-display">
+                    9919974371
+                  </a>
+                  <p class="text-[11px] text-slate-400">Master mechanic directly answers</p>
+                </div>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="flex items-start gap-3">
+                <div class="p-3 rounded-xl bg-green-500/15 text-green-400 shrink-0">
+                  <i data-lucide="message-square" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">WhatsApp Chat</h4>
+                  <a href="https://wa.me/919919974371" target="_blank" rel="noopener noreferrer" class="text-2xl font-black text-green-400 hover:underline font-display">
+                    9919974371
+                  </a>
+                  <p class="text-[11px] text-slate-400">Send sample photos & font names</p>
+                </div>
+              </div>
+
+              <!-- Workshop Hours -->
+              <div class="flex items-start gap-3">
+                <div class="p-3 rounded-xl bg-amber-500/15 text-amber-400 shrink-0">
+                  <i data-lucide="clock" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Working Hours</h4>
+                  <p class="text-base font-bold text-white">9:00 AM – 9:30 PM</p>
+                  <p class="text-[11px] text-slate-400">Open all 7 days of the week</p>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="flex items-start gap-3">
+                <div class="p-3 rounded-xl bg-purple-500/15 text-purple-400 shrink-0">
+                  <i data-lucide="map-pin" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Workshop Location</h4>
+                  <p class="text-base font-bold text-white">Chaudhary Auto Works</p>
+                  <p class="text-[11px] text-slate-400">Main Road, Two-Wheeler Market</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Interactive Booking Form -->
+          <div class="lg:col-span-5 bg-brand-surface p-6 sm:p-7 rounded-2xl border border-brand-border space-y-4 shadow-xl">
+            <h3 class="text-xl font-bold text-white">Request Callback / Quote</h3>
+            <p class="text-xs text-slate-400">Fill in below and we will automatically open WhatsApp with your exact inquiry ready to send.</p>
+
+            <form onsubmit="handleContactSubmit(event)" class="space-y-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Your Name</label>
+                <input type="text" id="contactName" required placeholder="e.g. Vikas Patel" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Phone Number</label>
+                <input type="tel" id="contactPhone" required placeholder="10 Digit Number" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Service or Product Needed</label>
+                <select id="contactSelect" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+                  <option value="Pi Cutter Radium Stickers">Pi Cutter Radium Stickers</option>
+                  <option value="Premium Vinyl Stickers">Premium Vinyl Decals & Wraps</option>
+                  <option value="Custom Vehicle Number Plates">Custom 3D / Embossed Number Plates</option>
+                  <option value="Custom Home Name Plates">Custom Home & Door Name Plates</option>
+                  <option value="Corporate Office Plates">Office Plates & Corporate Signage</option>
+                  <option value="Car & Vehicle Perfumes">Luxury Car & Vehicle Perfumes</option>
+                  <option value="Bike & Scooter Servicing">Bike & Scooter Repair / Servicing</option>
+                  <option value="Phone Holder for Bike or Car">Phone Holder for Bike or Car</option>
+                  <option value="Custom Key Chains">Custom Keychain</option>
+                  <option value="Multiple Works Package">Multiple Works Package</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Your Bike / Car Model or Plate Dimension</label>
+                <input type="text" id="contactVehicle" placeholder="e.g. Hero Splendor, Creta, 12x6 inch Office Plate" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-red text-white font-bold text-sm uppercase tracking-wider shadow-lg hover:brightness-110 active:scale-95 transition flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Submit Inquiry via WhatsApp</span>
+              </button>
+
+              <a href="tel:9919974371" class="w-full py-3 rounded-xl bg-brand-dark border border-brand-border text-center text-xs font-bold text-brand-orange uppercase block hover:border-brand-orange transition">
+                Or Call 9919974371 Now
+              </a>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black border-t border-brand-border py-12 text-slate-400 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-brand-border">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-orange flex items-center justify-center text-white font-bold">
+            <i data-lucide="wrench" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xl font-display font-bold text-white tracking-wider">CHAUDHARY AUTO WORKS</div>
+            <p class="text-xs text-slate-500">Stickers • Number Plates • Perfumes • Bike Care • Phone Holders • Keychains</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-slate-300 font-medium">
+          <a href="#stickers-section" class="hover:text-brand-orange transition">Pi Cutter Stickers</a>
+          <a href="#stickers-section" class="hover:text-brand-orange transition">Vinyl Decals</a>
+          <a href="#plates-perfumes" class="hover:text-brand-orange transition">Car Perfumes</a>
+          <a href="#plates-perfumes" class="hover:text-brand-orange transition">Vehicle Number Plates</a>
+          <a href="#signage-section" class="hover:text-brand-orange transition">Name & Office Plates</a>
+          <a href="#repair-section" class="hover:text-brand-orange transition">Bike Repair</a>
+          <a href="tel:9919974371" class="text-brand-orange font-bold">Call: 9919974371</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 Chaudhary Auto Works. All rights reserved. Helpline: +91 9919974371.</p>
+        <p class="flex items-center gap-1">
+          Precision Radium Graphics, Custom Signage & Complete Vehicle Servicing Studio
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CALL & WHATSAPP BUTTONS -->
+  <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+    <!-- Call Float Button -->
+    <a href="tel:9919974371" class="w-14 h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group relative" title="Call Chaudhary Auto Works">
+      <i data-lucide="phone" class="w-6 h-6 animate-pulse"></i>
+      <span class="absolute right-16 bg-brand-surface text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-brand-border whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+        Call 9919974371
+      </span>
+    </a>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919919974371?text=Hello%20Chaudhary%20Auto%20Works,%20I%20am%20interested%20in%20stickers,%20plates,%20perfumes%20or%20servicing" target="_blank" rel="noopener noreferrer" class="w-14 h-14 rounded-full bg-[#25D366] text-slate-950 flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group relative" title="Chat on WhatsApp">
+      <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
+      <span class="absolute right-16 bg-brand-surface text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-brand-border whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+        WhatsApp Us
+      </span>
+    </a>
+  </div>
+
+  <!-- INTERACTIVE MODAL POPUP -->
+  <div id="bookingModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-brand-card border border-brand-border w-full max-w-md rounded-3xl p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeBookingModal()" class="absolute top-5 right-5 p-2 rounded-lg bg-brand-dark border border-brand-border text-slate-400 hover:text-white transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="mb-5">
+        <span class="text-xs font-bold text-brand-orange uppercase tracking-wider">Fast Service Request</span>
+        <h3 class="text-2xl font-bold text-white mt-1">Chaudhary Auto Works</h3>
+        <p class="text-xs text-slate-400">Order customized stickers, number plates, perfumes, or schedule bike repair.</p>
+      </div>
+
+      <form onsubmit="handleModalSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Your Name</label>
+          <input type="text" id="modalName" required placeholder="Enter your name" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Phone Number</label>
+          <input type="tel" id="modalPhone" required placeholder="Enter 10-digit number" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Selected Product / Service</label>
+          <input type="text" id="modalServiceSelected" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-slate-200 font-semibold focus:outline-none" readonly>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Vehicle Model / Plate Requirement</label>
+          <input type="text" id="modalVehicle" placeholder="e.g. Hero Splendor, Door Name Plate, Office Cabin Board" class="w-full bg-brand-dark border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-orange transition">
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-red text-white font-bold text-sm uppercase tracking-wider shadow-lg hover:brightness-110 active:scale-95 transition flex items-center justify-center gap-2">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>Send via WhatsApp</span>
+        </button>
+
+        <a href="tel:9919974371" class="w-full py-3 rounded-xl bg-brand-dark border border-brand-border hover:border-brand-orange text-brand-orange font-bold text-xs uppercase tracking-wider text-center block transition">
+          Direct Call: 9919974371
+        </a>
+      </form>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function toggleMenu() {
+      mobileMenu.classList.toggle('hidden');
+    }
+    mobileMenuBtn.addEventListener('click', toggleMenu);
+
+    // Modal Operations
+    const bookingModal = document.getElementById('bookingModal');
+    const modalServiceSelected = document.getElementById('modalServiceSelected');
+
+    function openBookingModal(serviceName = 'Custom Order / Inquiry') {
+      modalServiceSelected.value = serviceName;
+      bookingModal.classList.remove('hidden');
+      bookingModal.classList.add('flex');
+    }
+
+    function closeBookingModal() {
+      bookingModal.classList.add('hidden');
+      bookingModal.classList.remove('flex');
+    }
+
+    bookingModal.addEventListener('click', (e) => {
+      if (e.target === bookingModal) {
+        closeBookingModal();
+      }
+    });
+
+    // Catalog Category Filter
+    function filterCatalog(category) {
+      const cards = document.querySelectorAll('.catalog-card');
+      const tabs = document.querySelectorAll('.tab-btn');
+
+      tabs.forEach(tab => {
+        if (tab.getAttribute('data-category') === category) {
+          tab.classList.add('bg-brand-orange', 'text-white');
+          tab.classList.remove('bg-brand-card', 'text-slate-300');
+        } else {
+          tab.classList.remove('bg-brand-orange', 'text-white');
+          tab.classList.add('bg-brand-card', 'text-slate-300');
+        }
+      });
+
+      cards.forEach(card => {
+        if (category === 'all' || card.classList.contains(category)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Estimate Calculator Logic
+    let selectedEstimateServices = [];
+
+    function updateTotalEstimate() {
+      const checkboxes = document.querySelectorAll('.calc-checkbox');
+      let total = 0;
+      selectedEstimateServices = [];
+
+      checkboxes.forEach(box => {
+        if (box.checked) {
+          total += parseInt(box.value, 10);
+          const serviceName = box.parentElement.querySelector('p').innerText;
+          selectedEstimateServices.push(serviceName);
+        }
+      });
+
+      const totalDisplay = document.getElementById('estimatedTotal');
+      totalDisplay.innerText = total > 0 ? `₹${total}` : '₹0';
+    }
+
+    function sendCalculatedQuote() {
+      if (selectedEstimateServices.length === 0) {
+        openBookingModal('General Estimate Consultation');
+        return;
+      }
+      const total = document.getElementById('estimatedTotal').innerText;
+      const listText = selectedEstimateServices.join(', ');
+      const message = `Hello Chaudhary Auto Works!%0A%0A*Estimated Services Selected:*%0A${encodeURIComponent(listText)}%0A%0A*Approximate Calculator Total:* ${encodeURIComponent(total)}%0A%0APlease let me know the final quote and schedule!`;
+      window.open(`https://wa.me/919919974371?text=${message}`, '_blank');
+    }
+
+    // Contact Form Submission (Direct to WhatsApp)
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const phone = document.getElementById('contactPhone').value.trim();
+      const service = document.getElementById('contactSelect').value;
+      const vehicle = document.getElementById('contactVehicle').value.trim();
+
+      const message = `Hello Chaudhary Auto Works!%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Service:* ${encodeURIComponent(service)}%0A*Vehicle Model:* ${encodeURIComponent(vehicle || 'Not specified')}`;
+      window.open(`https://wa.me/919919974371?text=${message}`, '_blank');
+    }
+
+    // Modal Form Submission
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const service = document.getElementById('modalServiceSelected').value;
+      const vehicle = document.getElementById('modalVehicle').value.trim();
+
+      const message = `Hello Chaudhary Auto Works!%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Service:* ${encodeURIComponent(service)}%0A*Vehicle:* ${encodeURIComponent(vehicle || 'Standard')}`;
+      closeBookingModal();
+      window.open(`https://wa.me/919919974371?text=${message}`, '_blank');
+    }
+  </script>
+</body>
+</html>
